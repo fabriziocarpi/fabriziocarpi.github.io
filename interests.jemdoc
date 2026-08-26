@@ -9,6 +9,22 @@ F. Carpi, J. Cho, K. J. Kim, C. J. Zhang --- VTC2026-Fall\n
 +[https://arxiv.org/abs/2607.15575 arXiv]+
 
 
+== Modulation
+
+Related work:
+- *AI\/ML-Based Asymmetric Modulation Constellations and Pilotless Communications* \n
+C. K. Lo, F. Carpi, J. Cho, C. J. Zhang --- VTC2025-Spring \n
++[https://doi.org/10.1109/VTC2025-Spring65109.2025.11174722 DOI]+
+
+
+== Waveform optimization
+
+Related work:
+- *Learned Pulse Shaping Design for PAPR Reduction in DFT-s-OFDM* \n
+F. Carpi, S. Rostami, J. Cho, S. Garg, E. Erkip, C. J. Zhang --- SPAWC 2024 \n
++[https://doi.org/10.1109/SPAWC60668.2024.10694070 DOI] | [https://arxiv.org/abs/2404.16137 arXiv] | [files/Poster_2024_SPAWC_pulse-shaping.pdf Poster]+
+
+
 == Task-aware compression in communication systems
 
 Related work:
@@ -40,14 +56,6 @@ F. Carpi --- Ph.D. Thesis 2024\n
 +[files/PhD_2024_FabrizioCarpi_dissertation.pdf Dissertation] | [files/PhD_2024_FabrizioCarpi_slides.pdf Slides]+
 
 
-== Waveform optimization
-
-Related work:
-- *Learned Pulse Shaping Design for PAPR Reduction in DFT-s-OFDM* \n
-F. Carpi, S. Rostami, J. Cho, S. Garg, E. Erkip, C. J. Zhang --- SPAWC 2024 \n
-+[https://doi.org/10.1109/SPAWC60668.2024.10694070 DOI] | [https://arxiv.org/abs/2404.16137 arXiv] | [files/Poster_2024_SPAWC_pulse-shaping.pdf Poster]+
-
-
 == Machine learning for channel decoding
 
 Related work:
@@ -76,9 +84,4 @@ F. Carpi, L. Davoli, M. Martalò, A. Cilfone, Y. Yu, Y. Wang, G. Ferrari --- ISW
 +[https://doi.org/10.1109/ISWCS.2019.8877315 DOI]+
 
 
-== Modulation
 
-Related work:
-- *AI\/ML-Based Asymmetric Modulation Constellations and Pilotless Communications* \n
-C. K. Lo, F. Carpi, J. Cho, C. J. Zhang --- VTC2025-Spring \n
-+[https://doi.org/10.1109/VTC2025-Spring65109.2025.11174722 DOI]+
