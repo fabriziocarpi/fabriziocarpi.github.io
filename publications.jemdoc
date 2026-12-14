@@ -5,11 +5,7 @@
 +[https://scholar.google.com/citations?user=lF42kl0AAAAJ Google Scholar] | [https://orcid.org/0000-0003-0406-9016 ORCID]+
 
 == Preprints
-- *F. Carpi*, J. Cho, K. J. Kim, C. J. Zhang, 
-"DFT-p-FDMA Based Chirp Transmission in CP-OFDM for Unified ISAC Waveform Design,"
-in /(to appear) IEEE VTC2026-Fall/, 
-Boston, USA, September 2026.\n
-+[https://arxiv.org/abs/2607.15575 arXiv]+
+
 
 
 == Journal
@@ -34,6 +30,12 @@ in / Computer Networks/,
 
 
 == Conference
+- *F. Carpi*, J. Cho, K. J. Kim, C. J. Zhang, 
+"DFT-p-FDMA Based Chirp Transmission in CP-OFDM for Unified ISAC Waveform Design,"
+in /Proc. 2026 IEEE 104th Vehicular Technology Conference (VTC2026-Fall)/, Boston, USA, 2026.\n
++[https://doi.org/10.1109/VTC2026-Fall68024.2026.11758251 DOI] | [https://arxiv.org/abs/2607.15575 arXiv]+
+
+
 - C. K. Lo, *F. Carpi*, J. Cho, C. J. Zhang, 
 "AI\/ML-Based Asymmetric Modulation Constellations and Pilotless Communications,"
 in / Proc. 2025 IEEE 101st Vehicular Technology Conference (VTC2025-Spring)/, Oslo, Norway, 2025.\n
